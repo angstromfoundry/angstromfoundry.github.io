@@ -1,0 +1,35 @@
+- name: Derek
+  photo: /images/members/DDKN.jpg
+  photo_brightness: 1.03
+  photo_contrast: 1.02
+  photo_alt: "Portrait of Derek"
+- name: Rachel
+  photo: /images/members/RHZE.jpg
+  photo_brightness: 0.98
+  photo_contrast: 0.94
+  photo_alt: "Portrait of Rachel"
+- name: Ruby
+  photo: /images/members/RZSR.jpg
+  photo_alt: "Portrait of Ruby"
+- name: Joey
+  photo: /images/members/JWZY.jpg
+  photo_brightness: 0.87
+  photo_contrast: 0.96
+  photo_alt: "Portrait of Joey"
+- name: Copernicus
+  photo: /images/members/CWSF.jpg
+  photo_brightness: 1.24
+  photo_contrast: 0.92
+  photo_alt: "Portrait of Copernicus"
+- name: Dr. Don
+  photo: /images/members/Don.jpg
+  photo_brightness: 1.18
+  photo_contrast: 1.02
+  photo_alt: "Portrait of Dr. Don"
+- name: Mike
+  photo: /images/members/MCW.jpg
+  photo_alt: "Portrait of Mike"
+- name: "we want YOU!"
+  photo: /images/members/comejoinus-.jpg
+  zoom_photo: true
+  photo_alt: "Neon sign reading Come Join Us! beside a megaphone"
